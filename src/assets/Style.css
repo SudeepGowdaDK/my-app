@@ -1,0 +1,17 @@
+.nav {
+    background-color: black;
+    text-align: center;
+    padding: 15px;
+    
+    
+}
+.navitem {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.navitem:hover {
+    transform: scale(0.1);
+}
